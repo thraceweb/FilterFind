@@ -1,0 +1,5 @@
+{
+  "name": "FilterFind",
+  "description": "A comprehensive search tool for auto part cross-references across global catalogs like Mann, Bosch, Mahle, Donaldson, UFI, and more.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,22 @@
+
+{
+  "name": "filterfind-ai",
+  "version": "1.0.0",
+  "description": "AI-powered filter cross-reference search engine.",
+  "main": "index.tsx",
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0",
+    "@google/genai": "^1.30.0"
+  },
+  "keywords": [
+    "automotive",
+    "filters",
+    "cross-reference",
+    "gemini-api",
+    "ai-search"
+  ],
+  "author": "",
+  "license": "MIT"
+}
